@@ -1,0 +1,7 @@
+{
+  "name": "LagosEats Social",
+  "description": "A cross-platform social cooking and food delivery app for Lagos, featuring live cooking streams, grocery delivery, and chef hiring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
